@@ -89,14 +89,26 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Un Comtrade Agentic Access](https://apis.io/agentic-access/un-comtrade/un-comtrade-agentic-access/)
+- [UN Comtrade Agentic Access](https://apis.io/agentic-access/un-comtrade/un-comtrade-agentic-access/)
 
-#### JSON Schema (2)
+#### JSON Schema (8)
 
 The data models the API reads and writes.
 
 - [UN Comtrade API Response Envelope](https://apis.io/schemas/un-comtrade/api-response/)
 - [UN Comtrade Trade Record](https://apis.io/schemas/un-comtrade/trade-record/)
+- [ApiResponse](https://apis.io/schemas/un-comtrade/un-comtrade-api-response/)
+- [BulkFileRecord](https://apis.io/schemas/un-comtrade/un-comtrade-bulk-file-record/)
+- [CountryGroup](https://apis.io/schemas/un-comtrade/un-comtrade-country-group/)
+- [DataAvailabilityRecord](https://apis.io/schemas/un-comtrade/un-comtrade-data-availability-record/)
+- [LiveUpdateRecord](https://apis.io/schemas/un-comtrade/un-comtrade-live-update-record/)
+- [MetadataRecord](https://apis.io/schemas/un-comtrade/un-comtrade-metadata-record/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Un Comtrade Context](https://apis.io/jsonld/un-comtrade/un-comtrade-context/)
 
 #### Examples (3)
 
@@ -116,24 +128,26 @@ Postman and Open Collection request collections.
 - [UN Comtrade Data Bulk Download Reference Data API](https://apis.io/collections/un-comtrade/open-un-comtrade-reference-data-api/)
 - [UN Comtrade Data Bulk Download Tariffline Data API](https://apis.io/collections/un-comtrade/open-un-comtrade-tariffline-data-api/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [UN Comtrade — jsonschema rules](https://apis.io/rules/un-comtrade/un-comtrade-jsonschema-spectral-rules/)
+- [UN Comtrade API Rules](https://apis.io/rules/un-comtrade/un-comtrade-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Un Comtrade Authentication](https://apis.io/security/un-comtrade/un-comtrade-authentication/)
-- [Un Comtrade Domain Security](https://apis.io/security/un-comtrade/un-comtrade-domain-security/)
+- [UN Comtrade Authentication](https://apis.io/security/un-comtrade/un-comtrade-authentication/)
+- [UN Comtrade Domain Security](https://apis.io/security/un-comtrade/un-comtrade-domain-security/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Plans](https://apis.io/plans/un-comtrade/plans/)
+- [UN Comtrade Plans Pricing](https://apis.io/plans/un-comtrade/un-comtrade-plans-pricing/)
 
 #### Rate limits (1)
 
@@ -151,22 +165,26 @@ What the API costs to run, by operation.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://un.org)
+- [Website](https://comtrade.un.org)
+- [Documentation](https://docs.un.org/)
+- [Changelog](https://comtrade.un.org/en/changelog)
+- [Terms of service](https://www.un.org/en/sections/about-website/terms-use/)
+- [Privacy policy](https://www.un.org/en/sections/about-website/privacy-notice/)
 
 ## API Evangelist rating
 
-**Kin Score 30.3** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 30.6** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 60.7 |
-| Contract quality | 49.4 |
+| Contract quality | 55.6 |
 | Contract governance | 9.8 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 28.6 |
-| Access clarity | 31.6 |
+| Access clarity | 25.5 |
 
-**Agent readiness 22.9** — agent-aware
+**Agent readiness 34.7** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -176,8 +194,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | na |
-| Error Semantics | — |
-| OpenAPI Examples | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -189,6 +207,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
