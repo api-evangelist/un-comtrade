@@ -167,6 +167,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://comtrade.un.org)
 - [Documentation](https://docs.un.org/)
+- [API reference](https://comtrade.un.org/en/api-docs)
 - [Changelog](https://comtrade.un.org/en/changelog)
 - [Terms of service](https://www.un.org/en/sections/about-website/terms-use/)
 - [Privacy policy](https://www.un.org/en/sections/about-website/privacy-notice/)
